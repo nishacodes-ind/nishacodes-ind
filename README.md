@@ -1,8 +1,8 @@
 # 👋 Hi, I'm Nisha Kumari!
 
-🎓 Electronics & Communication Engineering | NIT Sikkim '27
+🎓 Electronics & Communication Engineering | NIT Sikkim '28
 
-💻 C · C++ · Python · Git · Linux
+💻 C · C++ · Python · Git · Jupyter
 
 💡 Learning by building things that work
 
@@ -15,8 +15,8 @@
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
 
 ---
 
@@ -30,4 +30,4 @@
 
 ## 📊 LeetCode Stats
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Devshreev?theme=dark&ext=heatmap)](https://leetcode.com/u/Devshreev/)
+[![LeetCode Stats](https://leetcard.jacoblin.cool/nishakumari24?theme=dark&ext=heatmap)](https://leetcode.com/u/nishakumari24/)
